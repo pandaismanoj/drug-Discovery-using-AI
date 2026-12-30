@@ -1,0 +1,32 @@
+[
+  {
+    "name": "aspirin",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "expect_status": "candidate",
+    "expect_mw": 180.16,
+    "expect_pains": false
+  },
+  {
+    "name": "caffeine",
+    "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+    "expect_status": "candidate",
+    "expect_pains": false
+  },
+  {
+    "name": "propranolol",
+    "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "expect_status": "candidate",
+    "expect_pains": false
+  },
+  {
+    "name": "p-benzoquinone",
+    "smiles": "O=C1C=CC(=O)C=C1",
+    "expect_status": "rejected",
+    "expect_pains": true
+  },
+  {
+    "name": "invalid-smiles",
+    "smiles": "not_a_smiles",
+    "expect_status": "invalid"
+  }
+]
